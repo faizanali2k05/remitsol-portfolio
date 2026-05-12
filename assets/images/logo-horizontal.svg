@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="RemitSol">
+  <defs>
+    <linearGradient id="badgeGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F4D3A"/>
+      <stop offset="100%" stop-color="#08291F"/>
+    </linearGradient>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&amp;display=swap');
+      .wordmark {
+        font-family: 'Fraunces', 'Liberation Serif', Georgia, serif;
+        font-weight: 500;
+        font-size: 132px;
+        font-variation-settings: 'opsz' 144;
+        letter-spacing: -0.03em;
+        fill: #0C1814;
+      }
+    </style>
+  </defs>
+
+  <!-- Logo mark -->
+  <g>
+    <rect width="200" height="200" rx="44" ry="44" fill="url(#badgeGrad2)"/>
+    <path d="M 0 168 L 200 168 L 200 178 L 0 178 Z" fill="#C77F2E" opacity="0.85"/>
+    <path d="M 0 178 L 200 178 L 200 184 L 0 184 Z" fill="#E3A35B" opacity="0.75"/>
+    <path fill="#F5F0E6" fill-rule="evenodd" d="
+      M 56 38
+      L 114 38
+      C 138 38, 153 53, 153 75
+      C 153 92, 144 105, 128 110
+      L 154 158
+      L 122 158
+      L 99 114
+      L 82 114
+      L 82 158
+      L 56 158
+      Z
+      M 82 60
+      L 82 92
+      L 112 92
+      C 122 92, 128 86, 128 76
+      C 128 66, 122 60, 112 60
+      Z"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="232" y="144" class="wordmark">RemitSol</text>
+</svg>

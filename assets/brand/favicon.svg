@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="RemitSol">
+  <rect width="200" height="200" rx="36" ry="36" fill="#0F4D3A"/>
+  <path fill="#F5F0E6" fill-rule="evenodd" d="
+    M 50 32
+    L 116 32
+    C 142 32, 158 49, 158 73
+    C 158 92, 148 106, 130 112
+    L 158 168
+    L 124 168
+    L 99 116
+    L 82 116
+    L 82 168
+    L 50 168
+    Z
+    M 82 56
+    L 82 92
+    L 114 92
+    C 124 92, 130 86, 130 74
+    C 130 64, 124 56, 114 56
+    Z"/>
+</svg>
